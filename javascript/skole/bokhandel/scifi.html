@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BesteBøker</title>
+    <link rel="stylesheet" href="stilark.css">
+    <link rel="icon" type="image/x-icon" href="icons/logoBB.png">
+</head>
+<body>
+    <div id="hoved">
+        <div id="toppmeny">
+            <div id="toppvenstre">
+                <h1><a href="index.html" id="tittelnettside">BesteBøker</a></h1>
+                <a class="toppknapper" href="fantasy.html">Fantasy</a>
+                <a class="toppknapper" href="krim.html">Krim</a>
+                <a class="toppknapper" href="scifi.html">Sci-fi</a>
+                <a class="toppknapper" href="historie.html">Historie</a>
+            </div>
+            <div id="topphøyre">
+                <input type="search" placeholder="Search..." id="searchbar">
+                <img src="icons/shoppingcart.png" alt="handlevogn" id="handlevognicon">
+            </div>
+        </div>
+        <div id="innhold">
+            <h2>Vi anbefaler</h2>
+            <div class="rad">
+                <div class="bokboks">
+                    <img src="bilder/Bokbilder/Bokbilder/SciFi/barn/Lostcity.webp" alt="">
+                    <h4>Lost City</h4>
+                    <p>James Rollins</p>
+                </div>
+                <div class="bokboks">
+                    <img src="bilder/Bokbilder/Bokbilder/SciFi/voksne/neuromancer.webp" alt="">
+                    <h4>Neuromancer</h4>
+                    <p>William Gibson</p>
+                </div>
+                <div class="bokboks">
+                    <img src="bilder/Bokbilder/Bokbilder/SciFi/barn/gylnekompass.jpg" alt="">
+                    <h4>Gylne Kompass</h4>
+                    <p>Philip Pullman</p>
+                </div>
+                <div class="bokboks">
+                    <img src="bilder/Bokbilder/Bokbilder/SciFi/barn/hungergames.webp" alt="">
+                    <h4>Hunger Games</h4>
+                    <p>Suzanne Collins</p>
+                </div>
+            </div>
+            <h2>Andre klassikere</h2>
+            <div class="andreklassikere">
+                <div class="filterinput">
+                    <div>
+                        <input type="radio" name="filteralder" id="alle" value="ALLE">
+                        <label for="alle">Alle</label>
+                    </div>
+                    <div>
+                        <input type="radio" name="filteralder" id="barn" value="BARN">
+                        <label for="barn">Barn</label>
+                    </div>
+                    <div>
+                        <input type="radio" name="filteralder" id="voksne" value="VOKSNE">
+                        <label for="voksne">Voksne</label>
+                    </div>
+                </div>
+                <div class="rad">
+                    
+                </div>
+            </div>
+            <div id="handlevogn">
+                <div id="handlevogntopp">
+                    <h3>Handlekurv</h3>
+                    <p id="handlevognexit">&#10006</p>
+                </div>
+                <ul>
+                    <li>
+                        <div>
+                            <img src="" alt="">
+                            <div class="handlevognbokinformasjon">
+                                <h4>forfatter</h4>
+                                <p>tittel</p>
+                            </div>
+                        </div>
+                        <p>&#10006</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <footer>
+            <div id="footertekst">
+                <div class="punkter">
+                    <h3>Om oss</h3>
+                    <p>Om BesteBøker</p>
+                    <p>Ansvarlighet</p>
+                    <p>Ledelse</p>
+                </div>
+                <div class="punkter">
+                    <h3>Etablering og franchise</h3>
+                    <p>Etablering</p>
+                    <p>Vil du bli franchisetaker?</p>
+                </div>
+                <div class="punkter">
+                    <h3>Jobb hos BesteBøker</h3>
+                    <p>Søk jobb i BesteBøker</p>
+                    <p>Hvorfor søke jobb i BesteBøker</p>
+                </div>
+                <div class="punkter">
+                    <h3>Kontakt BesteBøker</h3>
+                    <p>Kundeservice</p>
+                    <p>Feedback</p>
+                    <p>Spørsmål og svar</p>
+                </div>
+            </div>
+            <div id="footererklæring">
+                <div>
+                    <p>Personverneklæring</p>
+                    <p>Vilkår og betingelser</p>
+                    <p>Cookie erklæring</p>
+                </div>
+                <div>
+                    <img src="icons/logoBB.png" class="icons" style="bottom: 10px;" alt="logo">
+                    <p>© 2025 BesteBøker av Filip P. og Hermann S. Alle rettigheter er forbeholdt.</p>
+                </div>
+            </div>
+        </footer> 
+    </div>
+    <script src="bøker.js"></script>
+    <script src="main.js"></script>
+    <script>
+        lag_alt(scifibøker, 'alle')
+        filterinput(scifibøker)
+    </script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var muligheter = 0
+        function dekryptering(tekst){
+            let dekryptert = '';
+            let rarebokstaver = false;
+            let bokstaver = 'abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+            let ord = ['du', 'er']
+            muligheter = 0;
+            for (let antall = 0; antall < 10**(tekst.length); antall++){
+                rarebokstaver = false;
+                dekryptert = ''
+                for (let i = 0; i < tekst.length; i++){
+                    if (tekst[i] == ' '){
+                        dekryptert += ' '
+                    }
+                    else if (i < muligheter.toString().length){
+                        dekryptert += String.fromCharCode(tekst.charCodeAt(i) - muligheter.toString()[i])
+                    }
+                    else if (bokstaver.includes(String.fromCharCode(tekst.charCodeAt(i) - antall)) != true){
+                        rarebokstaver = true;
+                    }
+                }
+                
+                if (rarebokstaver == false && ord.includes(dekryptert.slice(0, 3)) && ord.includes(dekryptert.slice(4, 7))) {
+                    console.log(dekryptert);
+                }
+                muligheter += 1
+            }
+            
+        }
+        dekryptering('g{ m{ qio')
+        console.log('ferdig')
+        
+    </script>
+</body>
+</html>

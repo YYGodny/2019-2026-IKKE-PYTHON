@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let ol =[
+            {land: "Spania", sted: 'Barcelona', årstall: 1992},
+            {land: 'USA', sted: 'Atlanta', årstall: 1996},
+            {land: 'Australia', sted: 'Sydney', årstall: 2000},
+            {land: 'Hellas', sted: 'Athen', årstall: 2004},
+            {land: 'Kina', sted: 'Beijing', årstall: 2008},
+            {land: 'Storbritannia', sted: 'London', årstall: 2012},
+            {land: 'Brasil', sted: 'Rio de Janeiro', årstall: 2016},
+            {land: 'Japan', sted: 'Tokyo', årstall: 2020}
+        ]
+
+        function skrivol(liste){
+            for (i of liste){
+                console.log(`sommer-OL i ${i['årstall']} ble arrangert i ${i['sted']} i ${i['land']}.»`)
+            }
+        }
+        skrivol(ol)
+        function sorterol(liste){
+            let newl = []
+            for (i of liste){
+                newl.push(i['land'])                
+            }
+
+            newl = newl.sort()
+            let newd = []
+            for (i in liste){
+                for (y in liste){
+                    if (newl[i] == liste[y]['land']){
+                        newd.push(liste[y])
+                    }
+                }
+            }
+            return newd
+        }
+        skrivol(sorterol(ol))
+        skrivol(ol.reverse())
+        
+    </script>
+</body>
+</html>

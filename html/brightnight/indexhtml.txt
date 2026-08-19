@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brightnight</title>
+    <link rel="stylesheet" href="hoved.css">
+    <link rel="stylesheet" href="stilark bunn.css">
+    <link rel="stylesheet" href="toppmeny.css">
+    <link rel="stylesheet" href="meningerstilark.css">
+    <link rel="stylesheet" href="test.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+</head>
+<body>
+    <div id="hoved">
+        <div id="toppmeny">
+            <div class="bokser">
+                <a href="om oss.html">OM OSS</a>
+                <a class="scrollable" href="#grunner">GRUNNER</a>
+                <a class="scrollable" href="#meninger">MENINGER</a>
+                <a href="Bærekraft!/bærekraft.html">BÆREKRAFT</a>
+            </div>
+            <div id="logo">
+                <div id="logoimg">
+                    <a href="index.html"><img  src="bilder/brightnightlogo 1.PNG" alt="logo av brightnight"></a>
+                </div>
+            </div>
+            <div class="knapp">
+                <a style="right: 50px;" href="Kjøp.html"><img src="bilder/Icons/shopping-bag.png" alt="" style="height: 40px;"></a>
+            </div>
+        </div>
+        <div id="topp">
+            <div id="hovedbilde">
+                <img src="bilder/Lang blank.png" alt="bilde av refleks">
+                <h1>DU SKINNER</h1>
+            </div>
+            <div id="fordeler">
+                <p>Gratis frakt</p>
+                <img src="bilder/Icons/Check.png" alt="">
+                <p>Tilfredsstillende kundeservice</p>
+                <img src="bilder/Icons/Check.png" alt="">
+                <p>Kvalitet i verdensklasse</p>
+                <img src="bilder/Icons/Check.png" alt="">
+                <p>Laget av genier</p>
+                <img src="bilder/Icons/Check.png" alt="">
+                <p>Veldig stilig</p>
+                <img src="bilder/Icons/Check.png" alt="">
+            </div>
+        </div>
+        <div id="grunner" style="margin-top: 80px;">
+            <div id="grunnerbokser">
+                <h2>Grunner for å kjøpe</h2>
+                <a class="kjøpnå" style="top: 30px;" href="Kjøp.html">FÅ DEN NÅ</a>
+                <div id="grunnerbokserboks">
+                    <div class="flipbokser">
+                        <div class="indreboks">
+                            <div class="frontbokser">
+                                <p>Grunn 4</p>
+                                <img src="bilder/Icons/flip.png" alt="et flip ikon">
+                            </div>
+                            <div class="bakboks">
+                                <p>Omnis mollitia ad, tempora ratione consequatur odit saepe voluptatum sit esse dolores explicabo quis illo possimus facilis dolorum distinctio alias est ducimus!</p>
+                            </div>
+                        </div>
+                        <div class="flipbokser2">
+                            <div class="indreboks2">
+                                <div class="frontbokser2">
+                                    <p>Grunn 3</p>
+                                    <img src="bilder/Icons/flip.png" alt="et flip ikon">
+                                </div>
+                                <div class="bakboks2">
+                                    <p>adipisicing elit. Voluptatibus delectus accusamus perferendis unde hic. Accusantium beatae incidunt, hic natus velit perspiciatis, dolore quis rerum officia explicabo nemo, iure ipsa enim.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flipbokser">
+                        <div class="indreboks">
+                            <div class="frontbokser">
+                                <p>Grunn 1</p>
+                                <img src="bilder/Icons/flip.png" alt="et flip ikon">
+                            </div>
+                            <div class="bakboks">
+                                <p>Debitis rem inventore corrupti et, a tenetur deserunt harum quia, perferendis illo libero recusandae modi! Ea perspiciatis dolores adipisci ducimus et ratione?</p>
+                            </div>
+                        </div>
+                        <div class="flipbokser2">
+                            <div class="indreboks2">
+                                <div class="frontbokser2">
+                                    <p>Grunn 2</p>
+                                    <img src="bilder/Icons/flip.png" alt="et flip ikon">
+                                </div>
+                                <div class="bakboks2">
+                                    <p>Obcaecati repellat velit temporibus ea modi tenetur ab laudantium suscipit, dolore culpa quaerat iure voluptatibus, sed accusantium commodi illo ex ad aliquid.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="grunnerbilde">
+                <img class="shadowimg" src="bilder/lys sekk.png" alt="sekk med refleks">
+            </div>
+        </div>
+        <div id="meninger" style="margin-top: 10%;">
+            <h1 style="margin-bottom: 5%;">Dette mener våre kunder</h1>
+            <div id="meninger2">
+                
+                <div class="item-1" id="meningsammensetning">
+                    <div id="meningboks">
+                        <h2>Carl</h2>
+                        ⭐⭐⭐⭐⭐
+                        <p>Jeg elsker dette produktet!</p>
+                    </div>
+                    <div id="meningboks">
+                        <h2>Maria</h2>
+                        ⭐⭐⭐⭐⭐
+                        <p>Beste kjøpet noensinne!</p>
+                    </div>
+                </div>
+        
+                <div class="item-2">
+                    <h2>Anna</h2>
+                    ⭐⭐⭐⭐⭐
+                    <p>Fantastisk kvalitet!</p>
+                </div>
+                <div class="item-3" id="meningsammensetning">
+                    <div class="meningboks" style="background-color: none;">
+                        <h2>Ola</h2>
+                        ⭐⭐⭐⭐⭐
+                        <p>Imponert over hvor bra det er!</p>
+                    </div>
+                    <div class="meningboks" style="background-color: none;">
+                        <h2>Emma</h2>
+                        ⭐⭐⭐⭐⭐
+                        <p>Et produkt jeg stoler på.</p>
+                    </div>
+                </div>
+            
+            </div>
+
+            
+            <!--
+            <div class="grid-container">
+                <div class="grid-item">
+                    <h2>Carl</h2>
+                    ⭐⭐⭐⭐⭐
+                    <p>Jeg elsker dette produktet!</p>
+                </div>
+                <div class="grid-item">
+                    <h2>Anna</h2>
+                    ⭐⭐⭐⭐⭐
+                    <p>Fantastisk kvalitet!</p>
+                </div>
+                <div class="grid-item">
+                    <h2>Jonas</h2>
+                    ⭐⭐⭐⭐⭐
+                    <p>Vil definitivt kjøpe igjen.</p>
+                </div>
+                <div class="grid-item">
+                    <h2>Maria</h2>
+                    ⭐⭐⭐⭐⭐
+                    <p>Beste kjøpet noensinne!</p>
+                </div>
+                <div class="grid-item">
+                    <h2>Ola</h2>
+                    ⭐⭐⭐⭐⭐
+                    <p>Imponert over hvor bra det er!</p>
+                </div>
+                <div class="grid-item">
+                    <h2>Eva</h2>
+                    ⭐⭐⭐⭐⭐
+                    <p>Kan ikke anbefale det nok.</p>
+                </div>
+                <div class="grid-item">
+                    <h2>Emma</h2>
+                    ⭐⭐⭐⭐⭐
+                    <p>Et produkt jeg stoler på.</p>
+                </div>
+                <div class="grid-item">
+                    <h2>Lucas</h2>
+                    ⭐⭐⭐⭐⭐
+                    <p>Utrolig fornøyd!</p>
+                </div>
+                <div class="grid-item">
+                    <h2>Ida</h2>
+                    ⭐⭐⭐⭐⭐
+                    <p>Virkelig overgår forventningene mine.</p>
+                </div>
+                <div class="grid-item">
+                    <h2>Emil</h2>
+                    ⭐⭐⭐⭐⭐
+                    <p>Et fantastisk produkt.</p>
+                </div>
+            </div>
+            -->
+            
+        
+        </div>
+        <div id="bunnhoved" style="margin-top: 20%;">
+            <div id="bunn">
+
+                <!-- Overskrift -->
+                <div id="overskrift">
+                    <b>BrightNight</b>
+                </div>
+    
+                <!-- Info Section -->
+                <div id="info">
+                    <h2>Info</h2>
+                    <p>
+                        <b><a href="#">Salgspolicy</a></b><br>
+                        <b><a href="#">Retur policy</a></b><br>
+                        <b><a href="#">Handelsvilkår</a></b><br>
+                        <b><a href="#">Privacy- & cookie policy</a></b>
+                    </p>
+                </div>
+    
+                <!-- Hjelp og Støtte Section -->
+                <div id="hjelp">
+                    <h2>Hjelp og Støtte</h2>
+                    <div><p><b>Kontakt oss:</b></p></div>
+                    <ul>
+                        <li>Email: <a href="mailto:support@brightnight.no">support@brightnight.no</a></li>
+                        <li>Adresse: Eksempelgate 123, 0456 Oslo</li>
+                    </ul>
+                    <p>
+                        <b><a href="#">Ofte stilte spørsmål</a></b><br>
+                        <b><a href="#">Retur</a></b>
+                    </p>
+                </div>
+    
+                <!-- Sosiale medier -->
+                <div id="sosial">
+                    <div>
+                        <h2>Følg oss!</h2>
+                    </div>
+              
+                    <div id="slogoer">
+                        <!-- Instagram -->
+                        <div>
+                            <div>
+                                <a href="https://www.instagram.com/brightnight"><img src="bilder/Icons/instagram.png" alt="Instagram"></a> 
+                            </div>
+                            <div>
+                                <a href="https://www.instagram.com/brightnight"><p>Instagram</p></a>
+                            </div>
+                        </div>
+    
+                        <!-- TikTok -->
+                        <div>
+                            <div>
+                                <a href="https://www.tiktok.com/@brightnight"><img src="bilder/Icons/tiktok.png" alt="TikTok"></a>
+                            </div>
+                            <div>
+                                <a href="https://www.tiktok.com/@brightnight"><p>TikTok</p></a>
+                            </div>
+                        </div>
+    
+                        <!-- Facebook -->
+                        <div>
+                            <div>
+                                <a href="https://www.facebook.com/brightnight"><img src="bilder/Icons/facebook.png" alt="Facebook"></a>                    
+                            </div>
+                            <div>
+                                <a href="https://www.facebook.com/brightnight"><p>Facebook</p></a>
+                            </div>
+                        </div>
+                    </div>
+    
+                </div>
+    
+                <!-- Footer Bottom Section -->
+                <div id="fot">
+                    <p>© 2024 BrightNight. All rights reserved.</p>
+    
+                    <!-- Logo -->
+                    <div id="logo">
+                        <img src="bilder/brightnightlogo 1.PNG" alt="BrightNight Logo">
+                    </div>
+    
+                    <!-- Organisasjonsnummer -->
+                    <div id="org">
+                        <p>Org nr: dr45</p>
+                    </div>
+                </div>
+    
+            </div>
+        </div>
+    </div>
+<script>
+    document.querySelectorAll('.flipbokser').forEach(boks => {
+        boks.addEventListener('click', () => {
+            const innerBox = boks.querySelector('.indreboks');
+            innerBox.classList.toggle('rotated');
+
+            // beveg flipbokser2
+            const flipBokser2 = boks.querySelector('.flipbokser2');
+            flipBokser2.classList.toggle('moved'); // bruker css-klasse for å flytte
+        });
+    });
+
+    document.querySelectorAll('.flipbokser2').forEach(boks2 => {
+        boks2.addEventListener('click', (event) => {
+            event.stopPropagation(); // hindrer klikk på flipbokser
+            const innerBox2 = boks2.querySelector('.indreboks2');
+            innerBox2.classList.toggle('rotated');
+        });
+    });
+
+    document.addEventListener('DOMContentLoaded', function() {
+        document.querySelectorAll('a.scrollable').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                behavior: 'smooth'
+                });
+            }
+            });
+        });
+    });
+
+</script>
+</body>
+</html>
+

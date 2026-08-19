@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="knapp1">knapp1</label>
+    <button id="knapp1"></button>
+    <label for="knapp2">knapp2</label>
+    <button id="knapp2"></button>
+    <p>tallet: </p>
+    <p>gjennomnittet: </p>
+    <script>
+        var knapper = document.querySelectorAll('button')
+        var tekst = document.querySelectorAll('p')
+        var liste = []
+        knapper[0].addEventListener('click', gjennomsnitt)
+        knapper[1].addEventListener('click', nullstill)
+        function gjennomsnitt(){
+            let rtall = Math.floor(Math.random()*10)
+            let gj = 0
+            liste.push(rtall)
+            for (i of liste){
+                gj += i
+            }
+            tekst[0].innerHTML = `tallet: ${rtall}`
+            tekst[1].innerHTML = `gjennomsnittet er: ${gj/liste.length}`
+        }
+        function nullstill(){
+            liste = []
+            tekst[0].innerHTML = `tallet: `
+            tekst[1].innerHTML = `gjennomsnittet er: `
+        }
+    </script>
+</body>
+</html>

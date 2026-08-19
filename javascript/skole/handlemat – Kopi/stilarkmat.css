@@ -1,0 +1,80 @@
+#hovedmat{background-color: #C0392B;}
+#mage{padding-top: 100px; text-transform: capitalize;}
+
+#sidemeny{
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    margin-top: 20px;
+    border: 1px solid #F4E1C1;
+    border-radius: 10px;
+    padding-right: 30px;
+    max-height: fit-content;
+}
+
+#sidemeny a{
+    text-decoration: none;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    color: black;
+    display: flex;
+    align-items: center;
+}
+
+#sidemeny img{
+    max-height: 70px;
+}
+
+#varerside{
+    width: 900px;
+    text-align: center;
+}
+
+#magesekk{
+    display: flex;
+    justify-content: space-between;
+}
+
+.vare {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    height: 300px;
+}
+
+.vare > img{
+    object-fit: contain;
+}
+
+.vare > p{
+    padding-top: 10px;
+}
+
+.vareinformasjon{
+    display: flex;
+    border-bottom: 1px solid #F4E1C1;
+    justify-content: space-between;
+    align-items: end;
+    padding-bottom: 10px;
+}
+
+.vareinformasjon img{
+    height: 50px;
+}
+.vareinformasjon img:hover{
+    cursor: pointer;
+}
+
+.matrad{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+}
+
+.shoppingcarticonkjøp:hover{
+    filter: brightness(80%);
+}
+.shoppingcarticonkjøp:active{
+    transform: translateY(4px);
+}

@@ -1,0 +1,59 @@
+#topp{grid-area: to;}
+#tekst{grid-area: te;}
+#bunn{grid-area: bu;}
+#bilder{grid-area: bi;}
+#linker{grid-area: li;}
+
+body{
+    background-color: rgb(243, 244, 244);
+}
+#hoved{
+    display: grid;
+    grid-template-areas: 'to to to'
+                         'li te bi'
+                         'li te bi'
+                         'bu bu bu';
+}
+
+#searchbar{grid-area: s;}
+#logo{
+    grid-area: l;
+    height: 148px;
+    width: 172px;
+}
+#logo img{
+    grid-area: l;
+    height: 148px;
+    width: 172px;
+}
+#gepardmain{
+    grid-area: gm;
+    width: 1172px;
+    height: 444.71px;
+    margin-left: 3%;
+
+    
+}
+
+#topp{
+    display: grid;
+    grid-template-areas: 'l s s'
+                         'gm gm gm';
+}
+
+#tekst{
+    width: 572px;
+}
+
+#link{
+    display: flex;
+    flex-direction: row;
+    width: 200px;
+    height: 785.33px;
+}
+#linkerinfobox{
+    width: 172px;
+    height: 108px;
+    background-color: #E0F2E9;
+    border-left: solid 2px black;
+}

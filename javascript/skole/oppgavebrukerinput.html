@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+
+        }
+        #fra, #til{
+            display: flex;
+            flex-direction: column;
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="fra">
+        <label for="fra">
+            <input type="radio" name="fra">Kr
+        </label>
+        <label for="fra">
+            <input type="radio" name="fra">Dollar
+        </label>
+        <label for="fra">
+            <input type="radio" name="fra">Euro
+        </label>
+        <label for="fra">
+            <input type="radio" name="fra">rupi
+        </label>
+    </div>
+    <label>
+        <input type="number" id="in">
+    </label>
+    <div id="til">
+        <label for="til">
+            <input type="radio" name="til">Kr
+        </label>
+        <label for="til">
+            <input type="radio" name="til">Dollar
+        </label>
+        <label for="til">
+            <input type="radio" name="til">Euro
+        </label>
+        <label for="til">
+            <input type="radio" name="til">rupi
+        </label>
+    </div>
+    <p>Det blir:</p>
+    
+    
+    <script>
+        var F = document.querySelectorAll('input[name="fra"]')
+        var T = document.querySelectorAll('input[name="til"]')
+        var f = document.querySelector('#fra').addEventListener('click', check)
+        var t = document.querySelector('#til').addEventListener('click', check)
+        
+        function check(){
+            fc = null
+            tc = null
+            let inp = document.querySelector('input[type="number"]').value
+            var valuta = {
+                kr: 1,
+                dollar: 11.26,
+                euro: 11.7,
+                rupi: 0.13
+            }
+            for (i in F){
+                if (F[i].checked == true){fc = i}
+            }
+            for (i in T){
+                if (T[i].checked == true){tc = i}
+            }
+            if (fc != null && tc != null && inp != 0 && inp > 0){
+                let konvertert = (Object.values(valuta)[fc]*inp)/Object.values(valuta)[tc]
+                document.querySelector('p').innerHTML = `Det blir: ${konvertert}`
+            }
+        }
+
+    </script>
+</body>
+</html>

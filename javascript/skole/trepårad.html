@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="trepåradcss.css">
+    <title>trepårad</title>
+</head>
+<body>
+    <div id="hoved">
+        <div class="boks" id='boks1' onclick="velg(1)"></div>
+        <div class="boks" id='boks2' onclick="velg(2)"></div>
+        <div class="boks" id='boks3' onclick="velg(3)"></div>
+        <div class="boks" id='boks4' onclick="velg(4)"></div>
+        <div class="boks" id='boks5' onclick="velg(5)"></div>
+        <div class="boks" id='boks6' onclick="velg(6)"></div>
+        <div class="boks" id='boks7' onclick="velg(7)"></div>
+        <div class="boks" id='boks8' onclick="velg(8)"></div>
+        <div class="boks" id='boks9' onclick="velg(9)"></div>
+    </div>
+    <script>
+        var spiller = 0;
+        var brettet =[
+            [0, 0, 0],
+            [0, 0, 0],
+            [0, 0, 0]
+        ];
+        function plasserute(sted, bokstav){
+            if (sted > 6){
+                if (sted == 9){
+                    brettet[2][2] = bokstav;
+                }
+                else{
+                    brettet[2][sted%3-1] = bokstav;
+                }   
+            }
+            else if (sted > 3 && sted < 7){
+                if (sted == 6){
+                    brettet[1][2] = bokstav
+                }
+                else{
+                    brettet[1][sted%3-1] = bokstav
+                }
+            }
+            else if (sted <= 3){
+                if (sted == 3){
+                    brettet[0][2] = bokstav
+                }
+                else{
+                    brettet[0][sted%3-1] = bokstav
+                }
+            }
+            
+        }
+        function sjekkvinner(bokstav){
+            let andrebokstav = 'O';
+            if (bokstav == 'O'){let andrebokstav = 'X'};
+            for (rad in brettet){
+                if (brettet[rad][0] == bokstav && brettet[rad][1] == bokstav && brettet[rad][2] == bokstav){
+                    document.getElementById(`boks${((Number(rad)+1)*3)-2}`).style.backgroundColor = 'green'
+                    document.getElementById(`boks${((Number(rad)+1)*3)-1}`).style.backgroundColor = 'green'
+                    document.getElementById(`boks${((Number(rad)+1)*3)}`).style.backgroundColor = 'green'
+                    return true
+                }
+                else if (brettet[0][rad] == bokstav && brettet[1][rad] == bokstav && brettet[2][rad] == bokstav){  
+                    document.getElementById(`boks${(Number(rad)+1)}`).style.backgroundColor = 'green'
+                    document.getElementById(`boks${(Number(rad)+1)+3}`).style.backgroundColor = 'green'
+                    document.getElementById(`boks${(Number(rad)+1)+6}`).style.backgroundColor = 'green' 
+                    return true
+                }
+                else if(brettet[0][0] == bokstav && brettet[1][1] == bokstav && brettet[2][2] == bokstav){
+                    document.getElementById(`boks1`).style.backgroundColor = 'green'
+                    document.getElementById(`boks5`).style.backgroundColor = 'green'
+                    document.getElementById(`boks9`).style.backgroundColor = 'green' 
+                    return true
+                }
+                else if(brettet[0][2] == bokstav && brettet[1][1] == bokstav && brettet[2][0] == bokstav){
+                    document.getElementById(`boks3`).style.backgroundColor = 'green'
+                    document.getElementById(`boks5`).style.backgroundColor = 'green'
+                    document.getElementById(`boks7`).style.backgroundColor = 'green' 
+                    return true
+                }
+                else{}
+                
+            }
+            
+        }
+
+        function velg(sted){
+            let boksen = 'boks'+sted
+            let symbol = ''
+            if (spiller % 2 == 0){
+                document.getElementById(boksen).innerHTML='<img class="bilde" src="O.png" alt="o">';
+                symbol = 'O'
+                plasserute(sted, symbol);
+            } else{
+                document.getElementById(boksen).innerHTML='<img class="bilde" src="X.png" alt="o">';
+                symbol = 'X'
+                plasserute(sted, symbol);
+            }
+            
+            if (sjekkvinner(symbol) == true){
+                console.log('vant')
+            }
+            spiller++
+            for (b of brettet){
+                console.log(b)
+            }
+        }
+
+    </script>
+</body>
+</html>

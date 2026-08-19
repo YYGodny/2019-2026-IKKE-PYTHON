@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .bkant{
+            border: 3px solid blue;
+        }
+    </style>
+</head>
+<body>
+    <h1>overskrift</h1>
+    <a id="lenkeNRK">NRK</a>
+    <a id="lenkeTV2">TV2</a>
+    <script>
+        var o = document.querySelector('h1')
+        o.className = 'bkant'
+        document.querySelector('#lenkeNRK').setAttribute('href', 'http://www.nrk.no')
+        document.querySelector('#lenkeNRK').setAttribute('target', '_blank')
+        document.querySelector('#lenkeTV2').setAttribute('href', 'http://www.tv2.no')
+        document.querySelector('#lenkeTV2').setAttribute('target', '_blank')
+    </script>
+</body>
+</html>

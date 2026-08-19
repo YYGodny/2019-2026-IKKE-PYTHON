@@ -1,0 +1,44 @@
+
+#topp{
+    display: flex;
+    grid-area: topp;
+    border: 2px solid black;
+
+}
+
+#tall{
+    display: grid;
+    grid-area: tall;
+    grid-template-columns:  auto auto auto;
+    grid-template-rows: auto auto auto;
+}
+
+.knapp{
+    display: flex;
+    border: 2px black solid;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    width: 100px;
+}
+
+#bunn{
+    display: flex;
+    grid-area: bunn;
+}
+
+#side{
+    display: flex;
+    grid-area: side;
+    flex-direction: column;
+}
+
+#hoved{
+    display: grid;
+    grid-template-areas: 'topp topp'
+                         'tall side'
+                         'tall side'
+                         'bunn side';
+    border: solid 2px black;
+    max-width: fit-content;
+}

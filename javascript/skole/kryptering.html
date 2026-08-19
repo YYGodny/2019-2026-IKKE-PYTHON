@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        function kryptering(tekst){
+            let kryptert = ''
+            for (let i = 0; i < tekst.length; i++){
+                kryptert += String.fromCharCode(tekst.charCodeAt(i) + 4);
+            }
+            return kryptert;
+        }
+        function dekryptering(tekst){
+            let dekryptert = ''
+            let rarebokstaver = false;
+            let bokstaver = 'abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ'
+            for (let antall = 0; antall < 1000; antall++){
+                rarebokstaver = false
+                dekryptert = ''
+
+                for (let i = 0; i < tekst.length; i++){
+                    dekryptert += String.fromCharCode(tekst.charCodeAt(i) - antall);
+                    if (bokstaver.includes(String.fromCharCode(tekst.charCodeAt(i) - antall)) != true){
+                        rarebokstaver = true;
+                    }
+                }
+                if (rarebokstaver == false){
+                    console.log(dekryptert);
+                }
+                
+
+                rarebokstaver = false
+                dekryptert = ''
+                for (let i = 0; i < tekst.length; i++){
+                    dekryptert += String.fromCharCode(tekst.charCodeAt(i) + antall);
+                    if (bokstaver.includes(String.fromCharCode(tekst.charCodeAt(i) + antall)) != true){
+                        rarebokstaver = true;
+                    }
+                }
+                if (rarebokstaver == false){
+                    console.log(dekryptert);
+                }
+
+            }
+            
+        }
+        dekryptering('ĎıĴıĸèĭĺèĻĳĽļèıèİķĬĭļ')
+        
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+.boks{
+    border: solid 2px black;
+    height: 200px;
+    width: 200px;
+}
+.bilde{
+    display: flex;
+    max-width: 100%;
+}
+#hoved{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-template-rows: auto auto auto;
+    height: 612px;
+    width: 612px;
+    border: solid 2px black;
+    margin-left: auto;
+    margin-right: auto;
+    
+}

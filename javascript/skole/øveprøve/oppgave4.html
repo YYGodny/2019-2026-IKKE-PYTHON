@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var aarstall = []
+        var skuddår = []
+        function antallår(til){
+            for (let fra = 1900; til >= fra; fra++){
+                aarstall.push(fra)
+            }
+            return aarstall
+        }
+        antallår(2200)
+        function antallskuddår(liste){
+            for (år of liste){
+                if (år % 4 == 0){
+                    if (år % 100 == 0 && år % 400 == 0){
+                        skuddår.push(år)
+                        continue
+                    }
+                    if (år % 100 != 0){
+                        skuddår.push(år)
+                    }
+                }
+            }
+            return skuddår
+        }
+
+        antallskuddår(aarstall)
+        function feire(startår, sluttår){
+            for (i of skuddår){
+                if (i >= startår && i <= sluttår){
+                    console.log(`Hurra! I år ${i} kan du feire bursdag!`)
+                }
+            }
+        }
+        feire(2004, 2200)
+    </script>
+</body>
+</html>

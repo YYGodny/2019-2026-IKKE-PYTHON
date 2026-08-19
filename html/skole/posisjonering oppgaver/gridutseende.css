@@ -1,0 +1,62 @@
+.topp {grid-area: t;}
+.meny {grid-area: m;}
+.hovedinnhold {grid-area: h;}
+.sidemeny {grid-area: s;}
+.nederst {grid-area: n;}
+*{
+    margin: 0;
+}
+#hoved{
+    background-color: black;
+    display: grid;
+    height: 100vh;
+    
+    row-gap: 10px;
+    column-gap: 10px;
+    grid-template-rows: 10% 10% auto auto 5%;
+    grid-template-areas: 't t t t'
+                         'm m m m'
+                         's h h h'
+                         's h h h'
+                         '. n n n';
+
+}
+
+.topp{
+    background-color: navy;
+}
+.meny{
+    background-color: navy;
+}
+.meny div{
+    background-color: beige;
+    display: flex;
+    justify-content: space-evenly;
+    position: sticky;
+    height: 100%;
+}
+.meny a{
+    border: solid 3px;
+    border-radius: 10px;
+    font-size: 20px;
+    padding: 3px;
+    align-self: center;
+}
+.hovedinnhold{
+    background-color: navy;
+}
+
+.sidemeny{
+    background-color: navy;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.sidemeny a{
+    background-color: beige;
+    height: 100%;
+    border: solid 1px;
+}
+.nederst{
+    background-color: navy;
+}

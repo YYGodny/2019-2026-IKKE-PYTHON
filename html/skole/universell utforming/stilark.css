@@ -1,0 +1,50 @@
+#fargeblinde{grid-area: f;}
+#meny{grid-area: m;}
+#eldre{grid-area: e;}
+#tittel{grid-area: t;}
+
+
+#hoved{
+    display: grid;
+    
+    grid-template-areas: 't t '
+                         'm m '
+                         'f e'
+                         ;
+
+}
+
+@media screen and (max-width: 700px) {
+    #hoved{
+        display: grid;
+        
+        grid-template-areas: 't'
+                             'm'
+                             'f'
+                             'e'
+                             ;
+    
+    }
+}
+
+
+#tittel{
+    text-align: center;
+    height: 20px;
+}
+
+#meny{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: aquamarine;
+    height: 30px;
+    align-items: center;
+}
+
+#fargeblinde{
+    display: flex;
+    background-color: beige;
+}
+#eldre{
+    display: flex;
+}

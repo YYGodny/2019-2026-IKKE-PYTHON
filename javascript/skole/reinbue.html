@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        
+        var farger = ['red', 'orange', 'yellow', 'green', 'blue', 'violet', 'white']
+        var starthøyde = 500
+        var b = document.body
+        for (i of farger){
+            b.innerHTML += `<div style="width: ${starthøyde}px; height: ${starthøyde}px; border-radius: 50%; background-color: ${i}; position: absolute; left: ${500 - starthøyde/2}px; top: ${500 - starthøyde/2}px;"></div>`
+            starthøyde -= 50
+        }
+        b.innerHTML += '<div style="height: 500px; width: 500px; top: 500px; left: 250px; background-color: white; position: absolute;"></div>'
+    </script>
+</body>
+</html>

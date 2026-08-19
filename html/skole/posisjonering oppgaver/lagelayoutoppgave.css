@@ -1,0 +1,50 @@
+.tv{grid-area: tv;}
+.nv{grid-area: nv;}
+.t2{grid-area: t2;}
+.t3{grid-area: t3;}
+.th{grid-area: th;}
+.block{grid-area: b;}
+.nh{grid-area: nh;}
+.n1{grid-area: n1;}
+.n2{grid-area: n2;}
+
+@media screen and (max-width: 100px){
+    #hoved{
+        display: grid;
+        grid-template-areas: 'tv t2 t3 th th'
+                             'tv b b n1 nh'
+                             'nv b b n2 nh';
+        gap: 15px;
+    }
+}
+
+ 
+.nv, .t2, .t3, .th, .n1, .n2{
+    display: flex;
+    padding: 5px;
+    background-color: aqua;
+    border-radius: 15px;
+    height: 200px;
+
+}
+.tv{
+    display: flex;
+    padding: 5px;
+    background-color: aqua;
+    border-radius: 15px;
+    
+}
+.block{
+    display: flex;
+    padding: 5px;
+    background-color: aqua;
+    border-radius: 15px;
+    
+}
+.nh{
+    display: flex;
+    padding: 5px;
+    background-color: aqua;
+    border-radius: 15px;
+    
+}

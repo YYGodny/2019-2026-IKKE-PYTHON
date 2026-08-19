@@ -1,0 +1,47 @@
+#olympiskeringer{
+    margin-top: 20%;
+    margin-right: 50%;
+    margin-left: 35%;
+}
+
+#øversteringer{
+    display: flex;
+}
+
+#nedersteringer{
+    display: flex;
+    margin-top: -65px;
+    margin-left: 65px;
+}
+
+#blåring{
+    border: solid blue;
+    border-width: 5px;
+    border-radius: 50%;
+    padding: 60px;
+    
+}
+#svartring{
+    border: solid black;
+    border-width: 5px;
+    border-radius: 50%;
+    padding: 60px;
+}
+#rødring{
+    border: solid red;
+    border-width: 5px;
+    border-radius: 50%;
+    padding: 60px;
+}
+#gulring{
+    border: solid yellow;
+    border-width: 5px;
+    border-radius: 50%;
+    padding: 60px;
+}
+#grønnring{
+    border: solid green;
+    border-width: 5px;
+    border-radius: 50%;
+    padding: 60px;
+}

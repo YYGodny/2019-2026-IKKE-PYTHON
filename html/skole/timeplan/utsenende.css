@@ -1,0 +1,118 @@
+h1{
+    text-align: center;
+}
+body{
+    background-image: url("empty-classroom-interior-school-or-college-class-vector-29389890.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: 'Arial', sans-serif;
+}   
+.timepl{
+    border: 5px solid;
+    border-collapse: collapse;
+    width: 1000px;
+    height: 500px;
+    margin-left: 0;
+    margin-right: auto;
+}
+.mainth{
+    border: 5px solid;
+    
+}
+
+.maintd{
+    border-right:  5px solid;
+}
+
+.fag{
+    border: 3px solid;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    height: 110px;
+    width: 110px;
+    border-radius: 20px;
+}
+
+.fag h2{
+    text-align: center;
+}
+
+.Lunsj{
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 3px solid;
+    border-radius: 30px;
+    background-color: #bb3e03;
+}
+
+.Lunsj h2{
+    text-align: center;
+}
+.tid{
+    border: none;
+    float: left;
+    height: 500px;
+}
+
+.tiden{
+    margin-left: auto;
+    margin-right: 5px;
+    margin-top: 5px;
+    margin-bottom: 0;
+    height: 100px;
+    width: 110px;
+    text-align: center;
+}
+
+#tidhd{
+    height: 100px;
+}
+
+.texttid{
+    border: 3px solid;
+    border-radius: 8px;
+    background-color: antiquewhite;
+}
+
+.ingenting{
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    height: 110px;
+    width: 110px;
+}
+
+#IT{
+    background-color: #94d2bd;
+}
+#Gym{
+    background-color: #9b2226;
+}
+#Norsk{
+    background-color: #ee9b00;
+}
+#Matte{
+    background-color: #005f73;
+}
+#Kjemi{
+    background-color: #0a9396;
+}
+#Fysikk{
+    background-color: #e9d8a6;
+}
+#Historie{
+    background-color: #ca6702;
+}
+#Fransk{
+    background-color: #ae2012;
+}
+#Fagdag{
+    background-color: #001219;
+    color: white;
+}

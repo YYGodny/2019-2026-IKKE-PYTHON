@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator</title>
+    <link rel="stylesheet" href="kalkulator.css">
+</head>
+<body>
+    <div id="hoved">
+        <div id="topp">
+            <p id="output">tekst</p>
+        </div>
+        <div id="tall">
+            <button class="knapp" onclick="bruktall(1)">1</button>
+            <button class="knapp" onclick="bruktall(2)">2</button>
+            <button class="knapp" onclick="bruktall(3)">3</button>
+            <button class="knapp" onclick="bruktall(4)">4</button>
+            <button class="knapp" onclick="bruktall(5)">5</button>
+            <button class="knapp" onclick="bruktall(6)">6</button>
+            <button class="knapp" onclick="bruktall(7)">7</button>
+            <button class="knapp" onclick="bruktall(8)">8</button>
+            <button class="knapp" onclick="bruktall(9)">9</button>
+        </div>
+        <div id="bunn">
+            <button class="knapp" onclick="bruktall(0)">0</button>
+            <button class="knapp" onclick="bruktall('+')">+</button>
+            <button class="knapp" onclick="bruktall('-')">-</button>
+        </div>
+        <div id="side">
+            <button class="knapp" onclick="bruktall('/')">/</button>
+            <button class="knapp" onclick="bruktall('+')">*</button>
+            <button class="knapp" onclick="bruktall('^2')">^2</button>
+            <button class="knapp" onclick="bruktall('=')">=</button>
+        </div>
+    </div>
+    <script>
+        var tallibruk = '';
+        var tegn = '+-/*=';
+        function bruktall(t){
+            if (typeof(t) == 'number'){
+                tallibruk += t;
+                document.getElementById('output').innerHTML = tallibruk;
+            }
+            if (typeof(t) == 'string'){
+                if (tegn.includes(tallibruk[tallibruk.length - 1])){
+                    tallibruk = tallibruk[0:-1] + t
+                    tallibruk[tallibruk.length - 1] = t/**replacer ikke**/
+                }else{
+                    tallibruk += t;
+                }
+                document.getElementById('output').innerHTML = tallibruk;
+                
+            }
+        }
+    </script>
+</body>
+</html>

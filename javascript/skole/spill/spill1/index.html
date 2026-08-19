@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="start_game()">
+    <button onmousedown="moveup()" onmouseup="stopmove()">UP</button>
+    <button onmousedown="moveright()" onmouseup="stopmove()">RIGHT</button>
+    <button onmousedown="moveleft()" onmouseup="stopmove()">LEFT</button>
+    <button onmousedown="movedown()" onmouseup="stopmove()">DOWN</button>
+    <script>
+        var gamepiece;
+        var obstacles = []
+
+        function start_game(){
+            gamepiece = new component(30, 30, 'blue', 10, 120)
+            obstacle = new component(10, 200, 'red', 300, 120)
+            myGameArea.start()
+        }
+
+        var myGameArea = {
+            canvas: document.createElement('canvas'),
+            start:function(){
+                this.canvas.width = 480;
+                this.canvas.height = 270;
+                this.context = this.canvas.getContext('2d');
+                document.body.insertBefore(this.canvas, document.body.childNodes[0])
+                this.frameNo = 0
+                this.interval = setInterval(updateGameArea, 20)
+                window.addEventListener('keydown', function(e) {
+                    myGameArea.keys = (myGameArea.keys || [])
+                    myGameArea.keys[e.keyCode] = true
+                })
+                window.addEventListener('keyup', function(e){
+                    myGameArea.keys[e.keyCode] = false
+                })
+            },
+            clear: function(){
+                this.context.clearRect(0, 0, this.canvas.width, this.canvas.height)
+            },
+            stop : function(){
+                clearInterval(this.interval)
+            }
+        }
+
+        function everyinterval(n){
+            if ((myGameArea.frameNo / n) % 1 == 0){return true}
+            return false
+        }
+
+        function component(width, height, color, x, y){
+            this.width = width
+            this.height = height
+            this.x = x
+            this.y = y
+            this.speedx = 0
+            this.speedy = 0
+            this.update = function(){
+                ctx = myGameArea.context;
+                ctx.fillStyle = color
+                ctx.fillRect(this.x, this.y, this.width, this.height)
+            }
+            this.newpos = function(){
+                this.x += this.speedx
+                this.y += this.speedy
+            }
+            this.crashwith = function(otherobj){
+                var myleft = this.x
+                var myright = this.x + this.width
+                var mytop = this.y
+                var mybottom = this.y + this.height
+                var otherleft = otherobj.x
+                var otherright = otherobj.x + otherobj.width
+                var othertop = otherobj.y
+                var otherbottom = otherobj.y + otherobj.height
+                var crash = true
+                if (mybottom < othertop || mytop > otherbottom || myright < otherleft || myleft > otherright){crash=false}
+                return crash
+            }
+        }
+
+        function moveup(){
+            gamepiece.speedy -= 1
+        }
+        function movedown(){
+            gamepiece.speedy += 1
+        }
+        function moveright(){
+            gamepiece.speedx += 1
+        }
+        function moveleft(){
+            gamepiece.speedx -= 1
+        }
+        function stopmove(){
+            gamepiece.speedx = 0
+            gamepiece.speedy = 0
+        }
+
+        function updateGameArea(){
+            var x, y;
+            for (i = 0; i < obstacles.length; i++){
+                if (gamepiece.crashwith(obstacles[i])){
+                    myGameArea.stop()
+                    return
+                }
+            }
+            
+            myGameArea.clear()
+            gamepiece.speedx = 0
+            gamepiece.speedy = 0
+            if (myGameArea.keys && myGameArea.keys[37]){gamepiece.speedx = -1}
+            if (myGameArea.keys && myGameArea.keys[39]){gamepiece.speedx = 1}
+            if (myGameArea.keys && myGameArea.keys[38]){gamepiece.speedy = -1}
+            if (myGameArea.keys && myGameArea.keys[40]){gamepiece.speedy = 1}
+            gamepiece.newpos()
+            gamepiece.update()
+            obstacle.update()
+            
+        }
+
+
+    </script>
+</body>
+</html>

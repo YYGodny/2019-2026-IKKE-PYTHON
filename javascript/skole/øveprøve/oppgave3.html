@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let karakterer = [3, 5, 4, 4, 6, 5, 5, 5, 6, 6]
+        karakterer.push(4, 4, 5)
+        karakterer.sort()
+        console.log(karakterer)
+        function snitt(liste){
+            let gjennomsnitt = 0
+            for (i of liste){gjennomsnitt += i}
+            return Math.round((gjennomsnitt/liste.length)*10)/10
+        }
+        console.log(snitt(karakterer))
+    </script>
+</body>
+</html>

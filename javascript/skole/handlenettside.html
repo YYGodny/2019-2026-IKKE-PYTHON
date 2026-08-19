@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #hoved{
+            display: flex;
+            flex-direction: column;
+        }
+        #topp{
+            display: flex;
+            justify-content: space-between;
+        }
+        .bokser{
+            height: 200px;
+            width: 150px;
+            background-color: aliceblue;
+            border: 1px solid black;
+        }
+        #midten{
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .row{
+            display: flex;
+        }
+        #hovedinnhold{
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+    <div id="hoved">
+        <div id="topp">
+            <h1>kjøp</h1>
+            <button></button>
+        </div>
+        <div id="hovedinnhold">
+            <div id="midten">
+            
+            </div>
+            <div id="høyre">
+                
+            </div>
+        </div>
+        
+        
+    </div>
+    <script>
+        var ting = document.querySelector('#midten')
+        console.log(ting)
+        var tall = 1
+        for (i = 0; i < 6; i++){
+            ting.innerHTML += '<div class="row"></div>'
+            for (y = 0; y < 4; y++){
+                let rad = document.querySelectorAll('.row')
+                rad[i].innerHTML += `<div class="bokser" id='${tall}'>${tall}</div>`
+                tall++
+            }
+        }
+        
+        for (i = 1; i < 25; i++){
+            document.getElementById(`${i}`).addEventListener('click', add)
+        }
+        
+        if (localStorage.handleliste){
+            console.log('hei')
+        } else{
+            localStorage.handleliste = ''
+        }
+            
+        var hl = 0
+        function add(e){
+            var b = document.querySelector('button')
+            localStorage.handleliste += `:${e.target.id}`
+            hl = localStorage.handleliste.split(':')
+            hl.shift()
+            b.innerHTML = hl.length
+            console.log(e.target.id)
+        }
+        console.log(ting)
+        document.querySelector('button').addEventListener('click', show)
+        function show(e){
+            let h = document.querySelector('#høyre')
+            h.innerHTML = ''
+            for (i of hl){
+                h.innerHTML += `<p>${i}</p>`
+            }
+            
+        }
+    </script>
+</body>
+</html>

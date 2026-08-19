@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <h1 id="o">overskrift</h1>
+    <p class="avsnitt">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsum, nam!</p>
+    <p class="avsnitt">Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo officiis placeat sed repellat accusamus, dignissimos nemo alias nostrum minus quidem.</p>
+    
+    <script>
+        var overskrift = document.querySelector('#o')
+        var avsnitt1 = document.querySelectorAll('p')[0]
+        var avsnitt2 = document.querySelectorAll('p')[1]
+        avsnitt1.innerHTML = '1'
+        avsnitt2.innerHTML = '2'
+        overskrift.innerHTML = 'o'
+        var b = document.querySelector('body')
+        b.innerHTML += '<table><ul><li>hei</li></ul></table>'
+        var tabell = document.querySelector('ul').style.border = '3px solid red'
+        document.querySelector('ul').innerHTML += '<li>hei2</li>'
+    </script>
+</body>
+</html>

@@ -1,0 +1,291 @@
+/**         alt annet       **/
+*{margin: 0; font-family: Arial, sans-serif;}
+
+#hovedbilde, #hovedbilde img{
+    width: 100%;
+}
+
+/**         Toppmeny        **/
+h1{
+    font-size: 38px;
+    font-family: Arial, sans-serif;
+}
+
+#toppmeny{
+    display: flex;
+    height: 80px;
+    width: 100%;
+    justify-content: space-between;
+    background-color: azure;
+}
+#toppvenstre, #topphøyre{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#toppvenstre{
+    width: 600px;
+}
+
+#tittelnettside{
+    text-decoration: none;
+    color: black;
+}
+
+.toppknapper{
+    color: black;
+    text-decoration: none;
+    padding: 15px 15px 15px 15px;
+    border-radius: 20px;
+}
+.toppknapper:hover{
+    background-color: lightgrey;
+}
+
+#topphøyre{
+    width: 350px;
+}
+
+#topphøyre img{
+    height: 40px;
+}
+
+input[type=search]{
+    position: relative; 
+    align-self: center; 
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background: white   url("icons/searchicon.jpg") no-repeat 130px;
+    background-size: contain;
+    border-radius: 20px;  
+    padding-left: 20px; 
+}
+
+/**         innhold         **/
+#innhold{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    justify-self: center;
+   
+}
+
+h2{
+    margin-top: 100px;
+    margin-bottom: 30px;
+}
+
+.rad{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.extended{
+    width: 100%;
+    overflow-x: scroll;
+    gap: 25px;
+    padding-bottom: 15px;
+}
+
+.bokboks{
+    display: flex;
+    flex-direction: column;
+    background-color: lightgrey;
+    height: 400px;
+    width: 250px;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+.bokboks:hover{cursor: pointer;}
+.bokboks:hover h4{text-decoration:underline;}
+
+.bokboks img{
+    width: 200px;
+    height: 300px;
+    margin-top: 20px;
+}
+
+.storbilde, .storbilde img{
+    position: relative;
+    width: 100%;
+    height: 500px;
+    background-color: aqua;
+    object-fit: cover;
+}
+
+.boksinnibilde{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-color:cadetblue;
+    width: 250px;
+    height: 200px;
+    padding: 40px;
+    top: -400px;
+    left: 60%;
+    gap: 20px;
+}
+
+/**         innhold undernettsider        **/
+.andreklassikere{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.mindre{
+    width: 200px;
+    height: 350px;
+    background-color: lightgrey;
+    padding: 0;
+}
+.mindre img{
+    width: 130px;
+    padding: 35px 35px 10px 35px;
+    height: auto;
+}
+
+.filterinput{
+    display: flex;
+    align-self: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+
+/**         FOOTER          **/
+footer{
+    margin-top: 150px;
+}
+
+#footertekst{
+    display: flex;
+    justify-content: space-between;
+    width: 1180px;
+    margin-right: auto;
+    margin-left: auto;
+    gap: 110px;
+    border-bottom: 1px solid black;
+    padding-bottom: 50px;
+}
+
+#footererklæring{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    display: flex;
+    justify-content: space-between;
+    width: 1180px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+#footererklæring div{
+    display: flex;
+    gap: 50px;
+}
+
+.icons{
+    position: relative;
+    height: 50px;
+    left: 20px;
+}
+
+/**     handlevogn      **/
+#handlevogn{
+    display: none;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 500px;
+    height: 100vh;
+    background-color: white;
+}
+
+#handlevogntopp{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+#handlevognexit{
+    font-size: x-large;
+}
+
+ul{
+    padding: 0;
+    overflow-y: scroll;
+    height: 100%
+}
+li{
+    display: flex;
+    height: 100px;
+    align-items: center;
+    padding: 20px;
+    justify-content: space-between;
+}
+li > div{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+li img{
+    height: 120px;
+}
+.handlevognbokinformasjon{
+    display: flex;
+    flex-direction: column;
+}
+
+/**     undersidebøker      **/
+.informasjonbok{
+    margin-top: 100px;
+    display: flex;
+}
+
+/**     animasjon       **/
+.ataganimasjon{
+    border-radius: 4px;
+    border: none;
+    color: black;
+    text-align: center;
+    font-size: 32px;
+    padding: 16px;
+    width: 160px;
+    transition: all 0.5s;
+    cursor: pointer;
+    left: -40px;
+}
+  
+.ataganimasjon{
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.5s;
+}
+  
+.ataganimasjon:after {
+    content: '»';
+    position: absolute;
+    opacity: 0;  
+    top: 14px;
+    right: -20px;
+    transition: 0.5s;
+}
+  
+.ataganimasjon:hover{
+    padding-right: 24px;
+    padding-left:8px;
+}
+  
+.ataganimasjon:hover:after {
+    opacity: 1;
+    right: 10px;
+}
+

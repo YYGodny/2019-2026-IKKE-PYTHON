@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .button{
+            width: 100px;
+            height: 100px;
+            background-color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="stein()">Stein</button>
+    <button onclick="saks()">Saks</button>
+    <button onclick="papir()">Papir</button>
+    <script>
+        var spiller1 = '';
+        var spiller2 = '';
+        var tur = 1;
+        function sjekkvinner(){
+            if (spiller1 == "saks" && spiller2 == "papir"){
+                console.log("spiller1 vant!");
+            }
+            else if (spiller1 == "papir" && spiller2 == "stein"){
+                console.log("spiller1 vant!");
+            }
+            else if (spiller1 == "stein" && spiller2 == "saks"){
+                console.log("spiller1 vant!");
+            }
+            else if (spiller1 == spiller2){
+                console.log("uavgjort");
+            }
+            else{
+                console.log("spiller2 vant!");
+            }
+        }
+        function saks(){
+            if (tur % 2 != 0){
+                spiller1 = "saks";
+                console.log("spiller1")
+            }
+            if (tur % 2 == 0){
+                spiller2 = "saks";
+                sjekkvinner();
+                console.log("spiller2")
+            }
+            tur += 1;
+        }
+        function stein(){
+            if (tur % 2 != 0){
+                spiller1 = "stein";
+                console.log("spiller1")
+            }
+            if (tur % 2 == 0){
+                spiller2 = "stein";
+                sjekkvinner();
+                console.log("spiller2")
+            }
+            tur += 1;
+        }
+        function papir(){
+            if (tur % 2 != 0){
+                spiller1 = "papir";
+                console.log("spiller1")
+            }
+            if (tur % 2 == 0){
+                spiller2 = "papir";
+                sjekkvinner();
+                console.log("spiller2")
+            }
+            tur += 1;
+        }
+    </script>
+</body>
+</html>

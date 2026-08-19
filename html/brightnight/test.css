@@ -1,0 +1,72 @@
+@import url(https://fonts.googleapis.com/css?family=Open+Sans:600);
+
+#meninger2 { 
+  font-family: 'Open Sans', 'sans-serif';
+  color: #cecece;
+  background: #222;
+  overflow: hidden;
+  width: 1000px;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#meningsammensetning{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+#meningboks{
+    height: 300px;
+    width: 400px;
+    background-color: white;
+    border-radius: 20px;
+}
+
+.item-1, 
+.item-2, 
+.item-3 {
+  position: absolute;
+  display: block;
+  width: 100%;
+  text-align: center;
+  font-size: 2em;
+  animation-duration: 20s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.item-1 {
+  animation-name: anim-1;
+}
+
+.item-2 {
+  animation-name: anim-2;
+}
+
+.item-3 {
+  animation-name: anim-3;
+}
+
+@keyframes anim-1 {
+  0%, 8.3% { opacity: 0; transform: translateX(-100%); }
+  8.3%, 25% { opacity: 1; transform: translateX(0); }
+  33.33%, 100% { opacity: 0; transform: translateX(100%); }
+}
+
+@keyframes anim-2 {
+  0%, 33.33% { opacity: 0; transform: translateX(-100%); }
+  41.63%, 58.29% { opacity: 1; transform: translateX(0); }
+  66.66%, 100% { opacity: 0; transform: translateX(100%); }
+}
+
+@keyframes anim-3 {
+  0%, 66.66% { opacity: 0; transform: translateX(-100%); }
+  74.96%, 91.62% { opacity: 1; transform: translateX(0); }
+  100% { opacity: 0; transform: translateX(100%); }
+}

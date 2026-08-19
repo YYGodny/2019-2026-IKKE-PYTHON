@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let list = [4,1, 213421, 324, 12347, 2]
+        function sorter(listen){
+            let maxt = 0;
+            let ny = []
+
+            for (let i = 0; i < listen.length; i++){
+                for (let antall = 0; i < listen.length; i++){
+                    if (maxt != ny[-1]){
+                        if (listen[antall] > maxt){
+                        maxt = listen[antall];
+                    }
+                    }
+                }
+                ny.push(maxt);
+                maxt = 0;
+            }
+        }
+    </script>
+</body>
+</html>

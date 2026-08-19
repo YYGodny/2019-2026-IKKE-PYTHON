@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function generation(age){
+            if (age <= 2012 && age >= 1997){
+                return 'Gen Z'
+            }
+            else if (age <= 1996 && age >= 1981){
+                return 'Millenials'
+            }
+            else if (age <= 1980 && age >= 1965){
+                return 'Gen X'
+            }
+            else if (age <= 1964 && age >= 1946){
+                return 'Boomers'
+            }
+            else{return 'ingenting'}
+        }
+        let filip = 2007
+        console.log(generation(filip))
+    </script>
+</body>
+</html>

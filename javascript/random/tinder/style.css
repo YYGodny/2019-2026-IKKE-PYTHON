@@ -1,0 +1,127 @@
+*{margin: 0;}
+#hoved{
+    display: flex;
+}
+
+#sidemeny{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    height: 100vh;
+    background-color: aquamarine;
+    overflow-y: auto;
+}
+
+.profilebox{
+    position: fixed;
+    left: 45%;
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    height: 350px;
+    width: 300px;
+    background-color: beige;
+}
+
+.profilebox > img{
+    height: 250px;
+    width: inherit;
+}
+
+.buttonsbox{
+    position: relative;
+    top: 40px;
+    display: flex;
+    width: inherit;
+    height: 100px;
+    
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.button{
+    display: flex;
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    align-items: center;
+    justify-content: center;
+}
+
+.navn{
+    display: flex;
+    position: relative;
+    top: 30px;
+    height: 20px;
+    justify-content: center;
+}
+
+#left{background-color: red;}
+#left:hover{filter: brightness(70%);}
+#left:active{transform: scale(90%);}
+#right{background-color: green;}
+#right:hover{filter: brightness(70%);}
+#right:active{transform: scale(90%);}
+#mid{background-color: white;}
+#mid:hover{filter: brightness(70%);}
+#mid:active{transform: scale(90%);}
+
+.storedprofile{
+    display: flex;
+    width: inherit;
+    height: 80px;
+    background-color: aqua;
+    align-items: center;
+}
+
+.storedprofile > img{
+    position: relative;
+    left: 10px;
+    height: 50px;
+    width: 50px;
+}
+
+.storedprofile > h3{
+    position: relative;
+    left: 10px;
+}
+
+@keyframes left-anim {
+  0% {
+    transform: translateX(0px) rotateZ(0deg);
+  }
+  
+  70% {
+    transform: translateX(-70vw) rotateZ(360deg);
+  }
+  
+  100% {
+    transform: translateX(-100vw) rotateZ(360deg);
+  }
+}
+@keyframes right-anim {
+  0% {
+    transform: translateX(0px) rotateZ(0deg);
+  }
+  
+  70% {
+    transform: translateX(70vw) rotateZ(360deg);
+  }
+  
+  100% {
+    transform: translateX(100vw) rotateZ(360deg);
+  }
+}
+@keyframes down-anim{
+    from {transform: translateY(0);}
+    to {transform: translateY(900px);}
+}
+.animate-on-click-left{
+    animation: left-anim 1s linear;
+}
+.animate-on-click-right{
+    animation: right-anim 1s linear;
+}
+.animate-on-click-down{
+    animation: down-anim 0.5s linear;
+}

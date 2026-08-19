@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #hoved{
+            height: 400px;
+            width: 400px;
+            border: 2px solid black;
+            margin-right: auto;
+            margin-left: auto;
+        }
+        .horisontal{
+            display: flex;
+
+        }
+        .rute{
+            display: flex;
+            height: 50px;
+            width: 50px;
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <div id="hoved">
+    </div>
+    <script>
+        /*lage sjakkbrett */
+        var brettet = []
+        var h = document.querySelector('#hoved')
+        var ruter = 1
+        for (i = 0; i < 8; i++){
+            h.innerHTML += '<div class="horisontal"></div>'
+            brettet.push([])
+            for (y = 0; y < 4; y++){
+                brettet[i].push(ruter)
+                if (i % 2 == 0){
+                    ruter += 1
+                    brettet[i].push(ruter)
+                    document.querySelectorAll('.horisontal')[i].innerHTML += `<div id="rute${ruter-1}" class="rute" style="background-color: azure;"></div>`
+                    ruter += 1
+                    document.querySelectorAll('.horisontal')[i].innerHTML += `<div id="rute${ruter-1}" class="rute"></div>`
+                    //console.log(`rute${ruter}, rute${ruter}`)
+                }else{
+                    ruter += 1
+                    brettet[i].push(ruter)
+                    document.querySelectorAll('.horisontal')[i].innerHTML += `<div id="rute${ruter-1}" class="rute"></div>`
+                    ruter += 1
+                    document.querySelectorAll('.horisontal')[i].innerHTML += `<div id="rute${ruter-1}" class="rute" style="background-color: azure;"></div>`
+                    //console.log(`rute${ruter}, rute${ruter}`)
+                }
+                
+            }
+        }
+        var chosen1 = 0
+        var chosen2 = 0
+        var valg = 0
+        for (i = 1; i < 65; i++){
+            document.getElementById(`rute${i}`).addEventListener('click', function(e){
+                //console.log(e.target.id)
+                document.getElementById(e.target.id).style.backgroundColor = 'red'
+                valg += 1
+                if (valg % 2 != 0){
+                    chosen1 = e.target.id
+                }
+                if (valg % 2 == 0){
+                    chosen2 = e.target.id
+                    checksee(chosen1, chosen2)
+                }
+                console.log(chosen1, chosen2)
+            })
+        }
+        console.log()
+        function checksee(target1, target2){
+            target1 = Number(target1.split('rute')[1])
+            let target1tall = target1
+            target2 = Number(target2.split('rute')[1])
+            console.log(target1, target2)
+            for (i in brettet){
+                if (brettet[i].indexOf(target1) != -1){
+                    target1 = [i, brettet[i].indexOf(target1)]
+                }
+                if (brettet[i].indexOf(target2) != -1){
+                    target2 = [i, brettet[i].indexOf(target2)]
+                }
+            }
+            
+            console.log(target1, target2)
+            let serhverandre = false
+            
+            if (target1[0] == target2[0]){
+                serhverandre = true
+                console.log('her1')
+            } else if (target1[1] == target2[1]){
+                serhverandre = true
+                console.log('her2')
+            } else if (Math.abs(target1[0] - target2[0]) == Math.abs(target1[1]-target2[1])) {
+                serhverandre = true
+                console.log('her3')
+            }
+            console.log(serhverandre)
+        }
+        console.log(brettet)
+    </script>
+</body>
+</html>

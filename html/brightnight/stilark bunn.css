@@ -1,0 +1,185 @@
+
+
+
+
+body{
+    margin: 0;
+    height: 2000px;
+}
+
+#bunn{
+
+    width: 100%;
+    background-color: #303841;
+    position: relative;
+    bottom: 0;
+    height: 400px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* To brede kolonner og én smal */
+    grid-template-rows: 0.4fr 1fr 0.2fr ;    /* Tre like rader */
+}
+
+#overskrift{
+    grid-column-start: 1;
+    grid-column-end: 4;
+    color: #F6C90E !important;
+    font-size: 4.5em;
+    overflow: hidden;
+    margin: auto;
+}
+#info{
+    background-color: #2E4750;
+    font-size: 1.5em;
+    padding: 10px;
+    padding-top: 0;
+    padding-bottom: 0;
+    border-right: #F6C90E solid 2px;
+}
+
+#hjelp{
+    border-right: #F6C90E solid 2px;
+    background-color: #2E4750;
+    font-size: 1.5em;
+    padding: 10px;
+    padding-top: 0;
+    margin: 0;
+    padding-bottom: 0;
+}
+
+#hjelp >div > p > b{
+    display: inline-block; /* Gjør at margin fungerer mer konsistent */
+    margin-bottom: 0px; /* Øker mellomrommet under hvert <b> */
+}
+
+
+
+#sosial{
+
+    background-color: #2E4750;
+    font-size: 1.5em;
+    display: grid;
+    padding: 10px;
+    padding-top: 0;
+    padding-bottom: 0;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 1fr  ; /* To brede kolonner og én smal */
+    grid-template-rows: 0.1fr 1fr ;    /* Tre like rader */
+}
+
+
+
+#slogoer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    justify-content: center;
+    gap: 10px;
+}
+
+#slogoer img{
+    width: 40px;
+    height: 40px;
+}
+
+#slogoer > div {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 1fr 3fr;
+}
+
+
+#fot{
+    background-color: #303841;
+    font-size: 1em;
+    display: grid;
+    grid-column-start: 1;
+    grid-column-end: 4;
+    grid-template-columns: 1fr 1fr 1fr; /* To brede kolonner og én smal */
+}
+
+#logo{
+    margin: auto;
+}
+#logo > img{
+    margin: 0 auto;
+    height: 50px;
+    width: auto;
+}
+#org{
+margin-left: 75%;
+}
+
+
+
+
+.container {
+    position: relative;
+    min-height: 100%; /* Sørger for at container dekker hele siden */
+}
+
+#bunn ul {
+    margin: 0;
+    padding-top: 0;
+
+}
+
+#bunn li {
+    font-size: 0.7em;
+    margin: 10px;
+}
+
+#bunn p {
+    margin: 0;
+}
+
+#bunn h2 {
+    margin: 0;
+    margin-bottom: 5px;
+    color: #F6C90E;
+}
+
+
+#bunn b {
+    display: inline-block; /* Gjør at margin fungerer mer konsistent */
+    margin-bottom: 10px; /* Øker mellomrommet under hvert <b> */
+}
+
+
+/* Standard stil for lenker */
+#bunn a {
+    color: #cfba8e;  /* Gullfarge for lenkene */
+    text-decoration: none; /* Fjerner standard understreking av lenker */
+    position: relative;  /* Kreves for å bruke pseudo-element */
+    transition: color 0.3s; /* Fargeendring på 0.3 sekunder */
+}
+
+/* Hover-effekt */
+#bunn a:hover {
+    color: #F6C90E;  /* Når man holder musen over, forblir lenken gull */
+}
+
+/* Pseudo-element for linje under lenken */
+#bunn a::after {
+    content: '';  /* Krever at det finnes innhold */
+    position: absolute;  /* Absolutt posisjon for å plassere linjen */
+    bottom: -2px;  /* Plassering rett under lenken */
+    left: 0;
+    width: 100%;  /* Full bredde av lenken */
+    height: 2px;  /* Høyden på linjen */
+    background-color: #F6C90E;  /* Gullfarge for linjen */
+    opacity: 0;  /* Start usynlig */
+    transition: opacity 0.3s ease-in-out;  /* Linjen blir gradvis synlig ved hover */
+}
+
+/* Når man holder musen over lenken, blir linjen synlig */
+a:hover::after {
+    opacity: 1;  /* Linjen blir synlig */
+}
+
+
+#bunn div{
+    color: #F6C90E;
+}

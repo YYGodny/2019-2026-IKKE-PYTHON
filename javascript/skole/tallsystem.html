@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <div style="display: flex; justify-content: space-evenly;">
+        <div style="display: flex; flex-direction: column; width: 20%;">
+            <input type="radio" name="inp" id="totallsystem">
+            <label for="totallsystem">totallsystem</label>
+            <input type="radio" name="inp" id="sekstentallsystem">
+            <label for="sekstentallsystem">sekstentallsystem</label>
+            <input type="radio" name="inp" id="titallsystem">
+            <label for="titallsystem">titallsystem</label>
+        </div>
+        <input type="number">
+        <div style="display: flex; flex-direction: column; width: 20%;">
+            <input type="radio" name="out" id="outtotallsystem">
+            <label for="outtotallsystem">totallsystem</label>
+            <input type="radio" name="out" id="outsekstentallsystem">
+            <label for="outsekstentallsystem">sekstentallsystem</label>
+            <input type="radio" name="out" id="outtitallsystem">
+            <label for="outtitallsystem">titallsystem</label>
+        </div>
+        <p></p>
+    </div>
+    
+    <script>
+
+        function konvert(tall, system){
+            let s = 0
+            if (system == 'totall'){
+                for (i in tall){
+                    s += tall[i]*2**(tall.length-i-1)
+                }
+            }
+            console.log(s)
+        }
+        konvert('1100', 'totall')
+    </script>
+</body>
+</html>

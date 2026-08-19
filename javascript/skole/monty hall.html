@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monty Hall</title>
+    <style>
+
+        .boks{
+            max-height: 300px;
+        }
+
+        #hoved{
+            display: grid;
+            justify-content: center;
+            grid-template-rows: auto auto;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="hoved">
+        <div style="display: flex; flex-direction: column;">
+            <h1>Monty Hall</h1>
+            <p>Velg en dør</p>
+        </div>
+        <div>
+            <img class="boks" id="dør1" src="https://www.swedoor.no/getmedia/f446686a-44f4-431e-9d89-a7729b25b7a0/img" alt="">
+            <img class="boks" id="dør2" src="https://www.swedoor.no/getmedia/f446686a-44f4-431e-9d89-a7729b25b7a0/img" alt="">
+            <img class="boks" id="dør3" src="https://www.swedoor.no/getmedia/f446686a-44f4-431e-9d89-a7729b25b7a0/img" alt="">    
+        </div>
+    </div>
+
+    <script>
+        var h = document.querySelectorAll('img')
+        for (i = 0; i < 3; i++){h[i].addEventListener('click', clicked)}
+        var vinnerdør = Math.floor(Math.random()*3+1)
+        var valg = 0
+        
+        function show (dør, tev){
+            let lt = [1, 2, 3]
+            lt.splice(lt.indexOf(vinnerdør), 1)
+            console.log(vinnerdør)
+            console.log(lt)
+            if (tev == 'taper'){
+                let r = Math.floor(Math.random()*2)
+                while (lt[r] == dør){
+                    r = Math.floor(Math.random()*2)
+                }
+                console.log(r)
+                console.log(lt[r])
+                h[lt[r]-1].src = 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Hausziege_04.jpg/250px-Hausziege_04.jpg'
+                lt.splice(lt[r-1], 1)
+                console.log(lt)
+            } else if(tev == 'vinner'){
+                h[lt[0]].src = 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Hausziege_04.jpg/250px-Hausziege_04.jpg'
+                h[vinnerdør-1].src = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ00HahxP19oe7RnZ3U4IyPhuox9WwCg3CUQ&s'
+            }
+        }
+        function clicked(e){
+            if (valg == 0){
+                if (e.target.id == 'dør1'){
+                show(1, 'taper')
+                valg += 1
+            } else if (e.target.id == 'dør2'){
+                show(2, 'taper')
+                valg += 1
+            } else{
+                show(3, 'taper')
+                valg += 1
+            }
+            } else{
+                show(0, 'vinner')
+            }
+            
+        }
+    </script>
+</body>
+</html>

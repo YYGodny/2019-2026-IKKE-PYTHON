@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #tittel{
+            display: flex;
+            justify-content: center;
+        }
+        #score{
+            display: flex;
+            justify-content: center;
+        }
+        .sirkel{
+            height: 50px;
+            width: 50px;
+            border-radius: 50%;
+            background-color: red;
+            border: 1px solid black;
+            position: absolute;
+        }
+        #hoved{
+            max-width: 100%;
+            max-height: 100%;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="tittel">SCORE</h1>
+    <p id="score">0</p>
+    <div id="hoved"></div>
+    <script>
+        var s = document.querySelector('#score')
+        var h = document.querySelector('#hoved')
+        var score = -50
+        function addscore(){
+            score += 50
+            s.innerHTML = score
+        }
+        function makesircle(){
+            let rx = Math.floor(Math.random()*1200)
+            let ry = Math.floor(Math.random()*400+100)
+            let rs = Math.floor(Math.random()*40 + 10)
+            var s = `<div class="sirkel" id='s' style="left: ${rx}px; top: ${ry}px; width: ${rs}px; height: ${rs}px"></div>`
+            h.innerHTML = ''
+            h.innerHTML += s
+            document.getElementById('s').addEventListener('click', makesircle)
+            addscore()
+        }
+        makesircle()
+        
+        
+    </script>
+</body>
+</html>

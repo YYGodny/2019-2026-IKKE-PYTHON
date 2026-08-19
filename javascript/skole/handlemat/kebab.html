@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kniv og Gaffel</title>
+    <link rel="stylesheet" href="stilark.css">
+    <link rel="stylesheet" href="stilarkmat.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="hovedmat">
+        <div id="toppmeny">
+            <div class="dropdown" style="position: relative; right: 200px;">
+                <p class="cursorhover animatedunderline">Menyen vår</p>
+                <nav class="dropdowncontent">
+                    <a href="salat.html">Salat</a>
+                    <a href="kebab.html">Kebab</a>
+                    <a href="pizza.html">Pizza</a>
+                    <a href="hamburger.html">Hamburger</a>
+                </nav>
+            </div>
+            <div id="logo">
+                <a href="index.html"><img src="bilder/food_logo.png" alt=""></a>
+            </div>
+            <div style="display: flex;">
+                <input type="search" placeholder="Search..." id="searchbar">
+                <div class="dropdown" id="handlevogn" style="position: relative;left: 200px;">
+                    <img src="bilder/icons/shoppingcart.png" class="icons" id="shoppingcarticon" style="margin-right: 32px;" alt="">
+                    <p id="antallvarer">0</p>
+                    <ul class="dropdowncontenthandle">
+                        <div id="handlevogntopp">handlevogn</div>
+                        <div id="items">
+                        </div>
+                        <div id="handlevognrabatt"></div>
+                        <div id="handlevognbunn">
+                            <p id="sum">Totalt: 0kr</p>
+                            <div class="button" id="kjøp">Kjøp nå</div>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div id="mage">
+            <div id="magesekk">
+                <div id="sidemeny">
+                    <a href="hamburger.html"><img src="bilder/hamburger/hamburger.png" alt="">Hamburger</a>
+                    <a href="salat.html"><img src="bilder/salat/salad.webp" alt="">Salat</a>
+                    <a href="pizza.html"><img src="bilder/pizza/pizza.png" alt="">Pizza</a>
+                    <a href="kebab.html"><img src="bilder/kebab/kebab.webp" alt="">Kebab</a>
+                </div>
+                <div id="varerside">
+                    <h2>KEBABER</h2>
+                </div>
+            </div>
+        </div>
+        <footer>
+            <div id="footertekst">
+                <div class="punkter">
+                    <h3>Om oss</h3>
+                    <p>Om Kniv og Gaffel</p>
+                    <p>Ansvarlighet</p>
+                    <p>Ledelse</p>
+                </div>
+                <div class="punkter">
+                    <h3>Etablering og franchise</h3>
+                    <p>Etablering</p>
+                    <p>Vil du bli franchisetaker?</p>
+                </div>
+                <div class="punkter">
+                    <h3>Jobb hos Kniv og Gaffel</h3>
+                    <p>Søk jobb i Kniv og Gaffel</p>
+                    <p>Hvorfor søke jobb i Kniv og Gaffel</p>
+                </div>
+                <div class="punkter">
+                    <h3>Kontakt Kniv og Gaffel</h3>
+                    <p>Kundeservice</p>
+                    <p>Feedback</p>
+                    <p>Spørsmål og svar</p>
+                </div>
+            </div>
+            <div id="footererklæring">
+                <div>
+                    <p>Personverneklæring</p>
+                    <p>Vilkår og betingelser</p>
+                    <p>Cookie erklæring</p>
+                </div>
+                <div>
+                    <img src="bilder/food_logo.png" class="icons" style="bottom: 10px;" alt="logo">
+                    <p>© 2025 Kniv og Gaffel av Filip P. Alle rettigheter er forbeholdt.</p>
+                </div>
+            </div>
+        </footer> 
+         
+    </div>
+    <script src="test.js"></script>
+    <script src="main.js"></script>
+    <script src="mat.js"></script>
+    <script src="test.js"></script>
+    <script>
+        lag_alt(kebaber)
+        lag_handleknapp()
+
+
+        console.log(kebaber)
+    </script>
+</body>
+</html>

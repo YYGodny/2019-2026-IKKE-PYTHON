@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let minbolig = {
+            navn: "filip",
+            adresse: "trasoppveien 2l",
+            størrelse: "1000m^2",
+            rom: ["soverom", "superstort soverom", "baderom", "superstort baderom", "basseng"],
+            informasjon: function(){
+                return 'jeg heter ' + this.navn + ' addressen er ' + this.adresse + ' den er ' + this.størrelse;
+            },
+            rominformasjon: function(){
+                for (let r in this.rom){
+                    console.log(this.rom[r]);
+                }
+            },
+            tilfeldigrom: function(){
+                tilfeldigtall = Math.floor(Math.random()*(this.rom.length-1))
+                console.log('tileldig' + this.rom[tilfeldigtall])
+            }
+        };
+        console.log(minbolig.informasjon())
+        console.log(minbolig.rominformasjon())
+        console.log(minbolig.tilfeldigrom())
+    </script>
+</body>
+</html>
